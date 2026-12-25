@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="550" viewBox="0 0 1040 550">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172b3a}.title{font-size:25px;font-weight:700}.sub{font-size:14px}.tick{font-size:12px}.value{font-size:11px;font-weight:700}</style>
+<text x="44" y="37" class="title">Pointing success across held-out scene conditions</text>
+<text x="44" y="64" class="sub">90 balanced scenes per condition; hit = predicted point on the visible target mask</text>
+<line x1="75" y1="420" x2="1010" y2="420" stroke="#DCE4EA"/>
+<text x="65" y="424" text-anchor="end" class="tick">0%</text>
+<line x1="75" y1="340.0" x2="1010" y2="340.0" stroke="#DCE4EA"/>
+<text x="65" y="344.0" text-anchor="end" class="tick">25%</text>
+<line x1="75" y1="260.0" x2="1010" y2="260.0" stroke="#DCE4EA"/>
+<text x="65" y="264.0" text-anchor="end" class="tick">50%</text>
+<line x1="75" y1="180.0" x2="1010" y2="180.0" stroke="#DCE4EA"/>
+<text x="65" y="184.0" text-anchor="end" class="tick">75%</text>
+<line x1="75" y1="100" x2="1010" y2="100" stroke="#DCE4EA"/>
+<text x="65" y="104" text-anchor="end" class="tick">100%</text>
+<rect x="113.5" y="356.00" width="30" height="64.00" rx="2" fill="#8394A0"/>
+<path d="M 128.5 325.88 V 378.26 M 123.5 325.88 H 133.5 M 123.5 378.26 H 133.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="128.5" y="318.88" text-anchor="middle" class="value">20%</text>
+<rect x="153.5" y="263.56" width="30" height="156.44" rx="2" fill="#DA8B29"/>
+<path d="M 168.5 231.05 V 295.77 M 163.5 231.05 H 173.5 M 163.5 295.77 H 173.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="168.5" y="224.05" text-anchor="middle" class="value">49%</text>
+<rect x="193.5" y="100.00" width="30" height="320.00" rx="2" fill="#0072B5"/>
+<path d="M 208.5 100.00 V 113.10 M 203.5 100.00 H 213.5 M 203.5 113.10 H 213.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="208.5" y="93.00" text-anchor="middle" class="value">100%</text>
+<text x="168.5" y="444" text-anchor="middle" class="tick">Clean / sparse</text>
+<rect x="300.5" y="377.33" width="30" height="42.67" rx="2" fill="#8394A0"/>
+<path d="M 315.5 350.00 V 395.06 M 310.5 350.00 H 320.5 M 310.5 395.06 H 320.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="315.5" y="343.00" text-anchor="middle" class="value">13%</text>
+<rect x="340.5" y="270.67" width="30" height="149.33" rx="2" fill="#DA8B29"/>
+<path d="M 355.5 237.93 V 302.53 M 350.5 237.93 H 360.5 M 350.5 302.53 H 360.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="355.5" y="230.93" text-anchor="middle" class="value">47%</text>
+<rect x="380.5" y="100.00" width="30" height="320.00" rx="2" fill="#0072B5"/>
+<path d="M 395.5 100.00 V 113.10 M 390.5 100.00 H 400.5 M 390.5 113.10 H 400.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="395.5" y="93.00" text-anchor="middle" class="value">100%</text>
+<text x="355.5" y="444" text-anchor="middle" class="tick">Clean / clutter</text>
+<rect x="487.5" y="373.78" width="30" height="46.22" rx="2" fill="#8394A0"/>
+<path d="M 502.5 345.89 V 392.35 M 497.5 345.89 H 507.5 M 497.5 392.35 H 507.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="502.5" y="338.89" text-anchor="middle" class="value">14%</text>
+<rect x="527.5" y="284.89" width="30" height="135.11" rx="2" fill="#DA8B29"/>
+<path d="M 542.5 251.88 V 315.86 M 537.5 251.88 H 547.5 M 537.5 315.86 H 547.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="542.5" y="244.88" text-anchor="middle" class="value">42%</text>
+<rect x="567.5" y="238.67" width="30" height="181.33" rx="2" fill="#0072B5"/>
+<path d="M 582.5 207.45 V 271.63 M 577.5 207.45 H 587.5 M 577.5 271.63 H 587.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="582.5" y="200.45" text-anchor="middle" class="value">57%</text>
+<text x="542.5" y="444" text-anchor="middle" class="tick">Appearance shift</text>
+<rect x="674.5" y="380.89" width="30" height="39.11" rx="2" fill="#8394A0"/>
+<path d="M 689.5 354.16 V 397.72 M 684.5 354.16 H 694.5 M 684.5 397.72 H 694.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="689.5" y="347.16" text-anchor="middle" class="value">12%</text>
+<rect x="714.5" y="334.67" width="30" height="85.33" rx="2" fill="#DA8B29"/>
+<path d="M 729.5 302.82 V 360.40 M 724.5 302.82 H 734.5 M 724.5 360.40 H 734.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="729.5" y="295.82" text-anchor="middle" class="value">27%</text>
+<rect x="754.5" y="103.56" width="30" height="316.44" rx="2" fill="#0072B5"/>
+<path d="M 769.5 100.63 V 119.29 M 764.5 100.63 H 774.5 M 764.5 119.29 H 774.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="769.5" y="93.63" text-anchor="middle" class="value">99%</text>
+<text x="729.5" y="444" text-anchor="middle" class="tick">Occlusion</text>
+<rect x="861.5" y="384.44" width="30" height="35.56" rx="2" fill="#8394A0"/>
+<path d="M 876.5 358.38 V 400.33 M 871.5 358.38 H 881.5 M 871.5 400.33 H 881.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="876.5" y="351.38" text-anchor="middle" class="value">11%</text>
+<rect x="901.5" y="334.67" width="30" height="85.33" rx="2" fill="#DA8B29"/>
+<path d="M 916.5 302.82 V 360.40 M 911.5 302.82 H 921.5 M 911.5 360.40 H 921.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="916.5" y="295.82" text-anchor="middle" class="value">27%</text>
+<rect x="941.5" y="252.89" width="30" height="167.11" rx="2" fill="#0072B5"/>
+<path d="M 956.5 220.84 V 285.52 M 951.5 220.84 H 961.5 M 951.5 285.52 H 961.5" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="956.5" y="213.84" text-anchor="middle" class="value">52%</text>
+<text x="916.5" y="444" text-anchor="middle" class="tick">Shift &amp; occlusion</text>
+<rect x="150" y="470" width="16" height="16" rx="2" fill="#8394A0"/>
+<text x="174" y="483" class="sub">Blind center</text>
+<rect x="360" y="470" width="16" height="16" rx="2" fill="#DA8B29"/>
+<text x="384" y="483" class="sub">Color only</text>
+<rect x="560" y="470" width="16" height="16" rx="2" fill="#0072B5"/>
+<text x="584" y="483" class="sub">Color + shape</text>
+<text x="74" y="527" class="tick">Error bars: pointwise 95% Wilson intervals. This synthetic pilot is not a test of real images or a learned model.</text></svg>

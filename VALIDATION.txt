@@ -1,0 +1,10 @@
+Validation performed on Linux x86-64 cloud CPU, NumPy 2.3.5, SciPy 1.17.0 and Pillow 13.0.0, with single-thread BLAS/OMP limits.
+- Eight unit tests passed before development evaluation, and again after held-out evaluation.
+- Protocol and generator/baselines frozen before held-out evaluation; recorded SHA256 hashes verified after results.
+- Development: 108 scenes, 324 predictions.
+- Held-out test: 450 scenes, 1,350 predictions; five conditions x 90 scenes, each balanced over 18 prompts.
+- Held-out generation 2.84 s and scoring 11.48 s wall-clock on this run (shell timer).
+- Independent audit verified 558 unique scene IDs and image hashes, disjoint splits, all target masks/areas/reference points, distinct color-shape pairs, hard distractors, and score/summary consistency across 1,674 predictions.
+- Full fresh deterministic replay matched every dataset image, full mask, visible mask, prompt/annotation manifest, and all prediction/score/summary CSVs and metadata JSON bytes. This was an integrity check using exactly the same seed/settings, not a selection of favorable results.
+- Example contact sheet visually inspected; SVG parsed successfully.
+- No real-world images, personal data, external datasets, paid APIs, GPU, or learned model used.
