@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="770" viewBox="0 0 1280 770" role="img" aria-labelledby="title desc">
+<title id="title">Paired factorial visual grounding: factor effects and accuracy by shape</title>
+<desc id="desc">Left shows marginal paired hit-rate differences and stratified base-bootstrap intervals; right displays held-out hit rates by shape. Classical synthetic reference methods only.</desc>
+<rect width="1280" height="770" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#162b3a">
+<text x="45" y="44" font-size="28" font-weight="700">What breaks classical visual pointing?</text>
+<text x="45" y="72" font-size="15" fill="#465966">Held-out factorial study · 72 base layouts × 16 matched variants · 1,152 synthetic images · two fixed methods</text>
+<text x="45" y="121" font-size="20" font-weight="700">Paired marginal factor effects</text>
+<text x="45" y="147" font-size="13" fill="#465966">Change in hit rate when factor is enabled, averaging other factors</text>
+<text x="690" y="121" font-size="20" font-weight="700">Hit rate across all factors</text>
+<text x="690" y="147" font-size="13" fill="#465966">Shape strata; 384 variants each, 1,152 overall</text>
+<line x1="168.0" x2="168.0" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="168.0" y="568" text-anchor="middle" font-size="12" fill="#465966">-50</text>
+<line x1="213.2" x2="213.2" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="213.2" y="568" text-anchor="middle" font-size="12" fill="#465966">-40</text>
+<line x1="258.4" x2="258.4" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="258.4" y="568" text-anchor="middle" font-size="12" fill="#465966">-30</text>
+<line x1="303.6" x2="303.6" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="303.6" y="568" text-anchor="middle" font-size="12" fill="#465966">-20</text>
+<line x1="348.8" x2="348.8" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="348.8" y="568" text-anchor="middle" font-size="12" fill="#465966">-10</text>
+<line x1="394.0" x2="394.0" y1="183" y2="541" stroke="#8496a3" stroke-width="2"/>
+<text x="394.0" y="568" text-anchor="middle" font-size="12" fill="#465966">+0</text>
+<line x1="439.2" x2="439.2" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="439.2" y="568" text-anchor="middle" font-size="12" fill="#465966">+10</text>
+<line x1="484.4" x2="484.4" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="484.4" y="568" text-anchor="middle" font-size="12" fill="#465966">+20</text>
+<line x1="529.6" x2="529.6" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="529.6" y="568" text-anchor="middle" font-size="12" fill="#465966">+30</text>
+<line x1="574.8" x2="574.8" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="574.8" y="568" text-anchor="middle" font-size="12" fill="#465966">+40</text>
+<line x1="620.0" x2="620.0" y1="183" y2="541" stroke="#e0e6ea" stroke-width="1"/>
+<text x="620.0" y="568" text-anchor="middle" font-size="12" fill="#465966">+50</text>
+<text x="45" y="230" font-size="14" font-weight="600">Rotation</text>
+<line x1="186.04861111111111" x2="255.10416666666666" y1="218" y2="218" stroke="#12679b" stroke-width="3"/>
+<line x1="186.04861111111111" x2="186.04861111111111" y1="213" y2="223" stroke="#12679b" stroke-width="2"/>
+<line x1="255.10416666666666" x2="255.10416666666666" y1="213" y2="223" stroke="#12679b" stroke-width="2"/>
+<circle cx="220.57638888888889" cy="218" r="5" fill="#12679b"/>
+<line x1="326.5138888888889" x2="358.6875" y1="243" y2="243" stroke="#b64f32" stroke-width="3"/>
+<line x1="326.5138888888889" x2="326.5138888888889" y1="238" y2="248" stroke="#b64f32" stroke-width="2"/>
+<line x1="358.6875" x2="358.6875" y1="238" y2="248" stroke="#b64f32" stroke-width="2"/>
+<circle cx="342.99305555555554" cy="243" r="5" fill="#b64f32"/>
+<text x="45" y="324" font-size="14" font-weight="600">Photometric</text>
+<line x1="357.9027777777777" x2="389.2916666666667" y1="312" y2="312" stroke="#12679b" stroke-width="3"/>
+<line x1="357.9027777777777" x2="357.9027777777777" y1="307" y2="317" stroke="#12679b" stroke-width="2"/>
+<line x1="389.2916666666667" x2="389.2916666666667" y1="307" y2="317" stroke="#12679b" stroke-width="2"/>
+<circle cx="374.38194444444446" cy="312" r="5" fill="#12679b"/>
+<line x1="351.625" x2="386.1527777777777" y1="337" y2="337" stroke="#b64f32" stroke-width="3"/>
+<line x1="351.625" x2="351.625" y1="332" y2="342" stroke="#b64f32" stroke-width="2"/>
+<line x1="386.1527777777777" x2="386.1527777777777" y1="332" y2="342" stroke="#b64f32" stroke-width="2"/>
+<circle cx="369.6736111111111" cy="337" r="5" fill="#b64f32"/>
+<text x="45" y="418" font-size="14" font-weight="600">Noise</text>
+<line x1="390.0763888888889" x2="396.3541666666667" y1="406" y2="406" stroke="#12679b" stroke-width="3"/>
+<line x1="390.0763888888889" x2="390.0763888888889" y1="401" y2="411" stroke="#12679b" stroke-width="2"/>
+<line x1="396.3541666666667" x2="396.3541666666667" y1="401" y2="411" stroke="#12679b" stroke-width="2"/>
+<circle cx="393.2152777777777" cy="406" r="5" fill="#12679b"/>
+<line x1="388.50694444444446" x2="394.7847222222223" y1="431" y2="431" stroke="#b64f32" stroke-width="3"/>
+<line x1="388.50694444444446" x2="388.50694444444446" y1="426" y2="436" stroke="#b64f32" stroke-width="2"/>
+<line x1="394.7847222222223" x2="394.7847222222223" y1="426" y2="436" stroke="#b64f32" stroke-width="2"/>
+<circle cx="391.6458333333333" cy="431" r="5" fill="#b64f32"/>
+<text x="45" y="512" font-size="14" font-weight="600">Occlusion</text>
+<line x1="357.11805555555554" x2="388.50694444444446" y1="500" y2="500" stroke="#12679b" stroke-width="3"/>
+<line x1="357.11805555555554" x2="357.11805555555554" y1="495" y2="505" stroke="#12679b" stroke-width="2"/>
+<line x1="388.50694444444446" x2="388.50694444444446" y1="495" y2="505" stroke="#12679b" stroke-width="2"/>
+<circle cx="372.8125" cy="500" r="5" fill="#12679b"/>
+<line x1="323.375" x2="354.7638888888889" y1="525" y2="525" stroke="#b64f32" stroke-width="3"/>
+<line x1="323.375" x2="323.375" y1="520" y2="530" stroke="#b64f32" stroke-width="2"/>
+<line x1="354.7638888888889" x2="354.7638888888889" y1="520" y2="530" stroke="#b64f32" stroke-width="2"/>
+<circle cx="338.2847222222223" cy="525" r="5" fill="#b64f32"/>
+<text x="390" y="598" text-anchor="middle" font-size="13">Hit-rate change (percentage points) · 95% descriptive intervals</text>
+<line x1="803.0" x2="803.0" y1="183" y2="541" stroke="#e0e6ea"/>
+<text x="803.0" y="568" text-anchor="middle" font-size="12" fill="#465966">0%</text>
+<line x1="883.4" x2="883.4" y1="183" y2="541" stroke="#e0e6ea"/>
+<text x="883.4" y="568" text-anchor="middle" font-size="12" fill="#465966">20%</text>
+<line x1="963.8" x2="963.8" y1="183" y2="541" stroke="#e0e6ea"/>
+<text x="963.8" y="568" text-anchor="middle" font-size="12" fill="#465966">40%</text>
+<line x1="1044.2" x2="1044.2" y1="183" y2="541" stroke="#e0e6ea"/>
+<text x="1044.2" y="568" text-anchor="middle" font-size="12" fill="#465966">60%</text>
+<line x1="1124.6" x2="1124.6" y1="183" y2="541" stroke="#e0e6ea"/>
+<text x="1124.6" y="568" text-anchor="middle" font-size="12" fill="#465966">80%</text>
+<line x1="1205.0" x2="1205.0" y1="183" y2="541" stroke="#e0e6ea"/>
+<text x="1205.0" y="568" text-anchor="middle" font-size="12" fill="#465966">100%</text>
+<text x="690" y="230" font-size="14" font-weight="600">All</text>
+<rect x="803" y="213" width="310.2239583333333" height="17" rx="2" fill="#12679b"/>
+<text x="1119.2239583333333" y="226" font-size="12" text-anchor="start" fill="#162b3a">77.2%</text>
+<rect x="803" y="237" width="367.453125" height="17" rx="2" fill="#b64f32"/>
+<text x="1166.453125" y="250" font-size="12" text-anchor="end" fill="#fff">91.4%</text>
+<text x="690" y="323" font-size="14" font-weight="600">Circle</text>
+<rect x="803" y="306" width="388.39062500000006" height="17" rx="2" fill="#12679b"/>
+<text x="1187.390625" y="319" font-size="12" text-anchor="end" fill="#fff">96.6%</text>
+<rect x="803" y="330" width="388.39062500000006" height="17" rx="2" fill="#b64f32"/>
+<text x="1187.390625" y="343" font-size="12" text-anchor="end" fill="#fff">96.6%</text>
+<text x="690" y="416" font-size="14" font-weight="600">Square</text>
+<rect x="803" y="399" width="287.89062500000006" height="17" rx="2" fill="#12679b"/>
+<text x="1096.890625" y="412" font-size="12" text-anchor="start" fill="#162b3a">71.6%</text>
+<rect x="803" y="423" width="330.81249999999994" height="17" rx="2" fill="#b64f32"/>
+<text x="1139.8125" y="436" font-size="12" text-anchor="start" fill="#162b3a">82.3%</text>
+<text x="690" y="509" font-size="14" font-weight="600">Triangle</text>
+<rect x="803" y="492" width="254.390625" height="17" rx="2" fill="#12679b"/>
+<text x="1063.390625" y="505" font-size="12" text-anchor="start" fill="#162b3a">63.3%</text>
+<rect x="803" y="516" width="383.15625" height="17" rx="2" fill="#b64f32"/>
+<text x="1182.15625" y="529" font-size="12" text-anchor="end" fill="#fff">95.3%</text>
+<text x="1004" y="598" text-anchor="middle" font-size="13">Visible target hit rate</text>
+<rect x="45" y="644" width="15" height="15" rx="2" fill="#12679b"/><text x="67" y="657" font-size="14">Frozen v1</text>
+<rect x="205" y="644" width="15" height="15" rx="2" fill="#b64f32"/><text x="227" y="657" font-size="14">Rotation bank</text>
+<text x="45" y="696" font-size="13" fill="#465966">Intervals resample entire layouts within each reference, not correlated scene variants; descriptive, not corrected for multiple comparisons.</text>
+<text x="45" y="721" font-size="13" fill="#465966">Known palette and geometric templates; no vision-language model, no real-image or causal generalization claim.</text></g></svg>

@@ -1,0 +1,5 @@
+Validation completed locally on Linux x86_64, CPython 3.12.16, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0.
+V1 grounding.py and PROTOCOL.md match the original v1 FROZEN_BEFORE_TEST.sha256 at commit ad00315c30374b00cf8252d1f24bff7e251e626f.
+The corrected full entrant command sh run.sh passed seven regression tests, freeze verification, all 1,728 generated scene manifests, 3,456 prediction/score records, independent point metric audit, base-geometry/RNG pairing, original-v1 and extension image digest separation.
+The first completed prediction and numerical output run stopped at mask-hash audit, due only to bool memory representation. See AUDIT_FIX.md. Corrected run used canonical uint8 0/1 mask digests and exactly matched every original prediction, score, summary, paired-effect and metadata file SHA-256 in PRE_AUDIT_RESULTS.sha256.
+No model, seed, factor, threshold, template bank or analysis parameter changed. No public repository change.

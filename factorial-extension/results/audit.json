@@ -1,0 +1,10 @@
+{
+  "scenes": 1728,
+  "base_layouts": 108,
+  "predictions": 3456,
+  "unique_images": 1728,
+  "v1_image_hash_overlap": 0,
+  "exact_base_geometry_hash_overlap": 0,
+  "paired_geometry_and_rng_check": "PASS",
+  "independent_point_metric_check": "PASS"
+}

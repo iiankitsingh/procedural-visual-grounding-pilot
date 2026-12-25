@@ -1,0 +1,33 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "arch": "x86_64",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pillow": "13.0.0",
+  "config": {
+    "master_seed": 2026122701,
+    "bootstrap_seed": 2026122702,
+    "bootstrap_replicates": 2000,
+    "dev_reps_per_reference": 2,
+    "test_reps_per_reference": 4,
+    "factor_order": [
+      "rotation",
+      "photometric",
+      "noise",
+      "occlusion"
+    ],
+    "rotation_template_degrees": [
+      -45,
+      -30,
+      -15,
+      0,
+      15,
+      30,
+      45
+    ],
+    "v1_commit": "ad00315c30374b00cf8252d1f24bff7e251e626f",
+    "v1_grounding_sha256": "05ec4ef01632cf95dd815ad30c84069898ca9851a0dc18b9bce61537bcdd0838",
+    "v1_protocol_sha256": "8675114dc63afe4d5fa4ea69ae31c120f790cb884532820827dd5a64f36f33a5"
+  }
+}
