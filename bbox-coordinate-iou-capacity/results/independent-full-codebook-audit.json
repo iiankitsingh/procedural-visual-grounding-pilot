@@ -1,0 +1,6 @@
+{
+  "checks": 8200,
+  "full_box_codebook_search_by_interval_length": true,
+  "max_absolute_iou_delta": 2.275957200481571e-14,
+  "numpy": "2.3.5"
+}

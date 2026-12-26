@@ -1,0 +1,132 @@
+[
+  {
+    "path": "annotations/android_studio_macos.json",
+    "sha256": "659a925e7373ae8980037d1b0c5eb45b365a3a6281a3fd23098efe125bc3b453",
+    "count": 80
+  },
+  {
+    "path": "annotations/autocad_windows.json",
+    "sha256": "eb6b5a067741b2b90abca0be053dd79075b83aa5ceb24eca94323656ceadb886",
+    "count": 34
+  },
+  {
+    "path": "annotations/blender_windows.json",
+    "sha256": "4cfa940040f129dd1c4b1209972fb0ac6f0b5af0ee5d5ea167a34465834673c8",
+    "count": 71
+  },
+  {
+    "path": "annotations/davinci_macos.json",
+    "sha256": "4141af54af7c214e6b5af9dc7d325902a8dc776c2f0f2f3f423eaea85077bad2",
+    "count": 44
+  },
+  {
+    "path": "annotations/eviews_windows.json",
+    "sha256": "05309964547c44d6376bc68c668ecbf9684bb91eb93ea75f865472f77f2bd754",
+    "count": 50
+  },
+  {
+    "path": "annotations/excel_macos.json",
+    "sha256": "b14145a4efe356c13129d708218d1722a1f03578775ea2dacd22f48c9287d382",
+    "count": 64
+  },
+  {
+    "path": "annotations/fruitloops_windows.json",
+    "sha256": "18ab95493e888af64f600266ec41d4761cd30a9524acfb02f82337fd488096b2",
+    "count": 57
+  },
+  {
+    "path": "annotations/illustrator_windows.json",
+    "sha256": "facaa40c50f8a6aecbbc35266666d1df764c2a41b2c0327a37283497250cab46",
+    "count": 31
+  },
+  {
+    "path": "annotations/inventor_windows.json",
+    "sha256": "b1b09ddb3ccd661adf9af1167e094881d76fe55d7b87953ab2e04a7c9742b9e5",
+    "count": 70
+  },
+  {
+    "path": "annotations/linux_common_linux.json",
+    "sha256": "c4d8a7067d3e8318203f9d83a4c6bd3396bb923d76197314150f63b38c80696b",
+    "count": 50
+  },
+  {
+    "path": "annotations/macos_common_macos.json",
+    "sha256": "1cc16a816a9d791cf7bbd2f8a1de5964d0ccbc3f9aefc800983e74a829b74666",
+    "count": 65
+  },
+  {
+    "path": "annotations/matlab_macos.json",
+    "sha256": "05ba41b220fca3979974497f51f0d6f3019e4f249b4baecbf80ae35bdcc77336",
+    "count": 93
+  },
+  {
+    "path": "annotations/origin_windows.json",
+    "sha256": "b4106328155e1da47776baf915ac0891b10b4f6962b8bf4dd2577650e03027c1",
+    "count": 62
+  },
+  {
+    "path": "annotations/photoshop_windows.json",
+    "sha256": "129118c7dd41ccb86b09a1807fdebea6cad938d89607f5f03f6966b742c3f7af",
+    "count": 51
+  },
+  {
+    "path": "annotations/powerpoint_windows.json",
+    "sha256": "0ab08a5a474050feb102b1b334d924f7e688c47d4fe3374a8aba5b99362aa32b",
+    "count": 82
+  },
+  {
+    "path": "annotations/premiere_windows.json",
+    "sha256": "8dfd1e814e881a44efeeb55c162e32bda052db39c70e65b47feeb76864bbad2f",
+    "count": 52
+  },
+  {
+    "path": "annotations/pycharm_macos.json",
+    "sha256": "6f9d19cf3993ce5d3e834a7787c80d01ae0299a3f8323c911a0fba268a70c363",
+    "count": 78
+  },
+  {
+    "path": "annotations/quartus_windows.json",
+    "sha256": "7baa2bd89d94071167e99f3c719c66aa4ba56d0b3b11561a3b169f9cc8972a73",
+    "count": 45
+  },
+  {
+    "path": "annotations/solidworks_windows.json",
+    "sha256": "daa72164ab77ef26c254e2641940b18e1b828b380946105ba008ece3ee5a1767",
+    "count": 77
+  },
+  {
+    "path": "annotations/stata_windows.json",
+    "sha256": "c782e6d4e65857adcef63f8378240e4458d7a2b6cbf645edc6a76ac3ddacf1ee",
+    "count": 49
+  },
+  {
+    "path": "annotations/unreal_engine_windows.json",
+    "sha256": "0fe302e4b5a92568c0aeae8eafcb92ab87d464ddad01efa5f2970675e1eb2f51",
+    "count": 35
+  },
+  {
+    "path": "annotations/vivado_windows.json",
+    "sha256": "606de3c79ce8c7fc905814773c5f883e832bda0de104264e58f694d53571870e",
+    "count": 80
+  },
+  {
+    "path": "annotations/vmware_macos.json",
+    "sha256": "8bbb63fa8f01d48809fcc41dd94d0676cd52e5d31697524c1fe0863e420b09e8",
+    "count": 41
+  },
+  {
+    "path": "annotations/vscode_macos.json",
+    "sha256": "55f9b91d3986d8fb027c76b0518b2eb8aa94139601014c4125f81bf839a4667a",
+    "count": 55
+  },
+  {
+    "path": "annotations/windows_common_windows.json",
+    "sha256": "ddc8a84edfcbb98ff00cdbfcaa196badaa672b77d843cca07d274f49598d5c15",
+    "count": 81
+  },
+  {
+    "path": "annotations/word_macos.json",
+    "sha256": "a5547fe13b7eab2f1945fd7e7afa5bd2c97d157e442f79a71e1ac9fae3e23208",
+    "count": 84
+  }
+]

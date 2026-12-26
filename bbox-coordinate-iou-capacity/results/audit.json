@@ -1,0 +1,14 @@
+{
+  "float_oracle_checks": 24600,
+  "numpy_version": "2.3.5",
+  "oracle_dominance_checks": 8200,
+  "source_audit": {
+    "osworld_bbox": 470,
+    "osworld_clipped": 2,
+    "osworld_polygon": 40,
+    "osworld_refusal": 54,
+    "screenspot_excluded": 1,
+    "screenspot_raw": 1581
+  },
+  "visible_annotations": 2050
+}
