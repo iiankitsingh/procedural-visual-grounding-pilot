@@ -1,0 +1,15 @@
+{
+  "status": "running",
+  "model_id": "google/siglip-base-patch16-224",
+  "model_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+  "model_safetensors_sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+  "benchmark_original_commit": "ad00315c30374b00cf8252d1f24bff7e251e626f",
+  "benchmark_manifest_sha256": "b72da3bbc3323cd43c0224329a12138c50a77e5771b6420659b1f5609f4af623",
+  "split": "test",
+  "scenes": 180,
+  "cpu_threads": 3,
+  "platform": "Linux",
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "numpy": "2.3.5"
+}

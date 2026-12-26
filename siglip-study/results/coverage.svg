@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#1c3140}.title{font-size:24px;font-weight:bold}.sub{font-size:14px}.tick{font-size:12px}.value{font-size:11px;font-weight:bold}</style>
+<text x="42" y="37" class="title">Frozen SigLIP region ranking vs matched classical control</text>
+<text x="42" y="64" class="sub">120 held-out synthetic scenes; 24 scenes per condition; visible-target point hit rate</text>
+<line x1="82" y1="415" x2="1050" y2="415" stroke="#dce5eb"/>
+<text x="72" y="419" text-anchor="end" class="tick">0%</text>
+<line x1="82" y1="337.5" x2="1050" y2="337.5" stroke="#dce5eb"/>
+<text x="72" y="341.5" text-anchor="end" class="tick">25%</text>
+<line x1="82" y1="260.0" x2="1050" y2="260.0" stroke="#dce5eb"/>
+<text x="72" y="264.0" text-anchor="end" class="tick">50%</text>
+<line x1="82" y1="182.5" x2="1050" y2="182.5" stroke="#dce5eb"/>
+<text x="72" y="186.5" text-anchor="end" class="tick">75%</text>
+<line x1="82" y1="105" x2="1050" y2="105" stroke="#dce5eb"/>
+<text x="72" y="109" text-anchor="end" class="tick">100%</text>
+<rect x="121.80000000000001" y="105.00" width="30" height="310.00" rx="2" fill="#006DAD"/>
+<path d="M 136.8 105.00 V 147.77 M 131.8 105.00 H 141.8 M 131.8 147.77 H 141.8" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="136.8" y="99.00" text-anchor="middle" class="value">100%</text>
+<rect x="163.8" y="105.00" width="30" height="310.00" rx="2" fill="#DC8C24"/>
+<path d="M 178.8 105.00 V 147.77 M 173.8 105.00 H 183.8 M 173.8 147.77 H 183.8" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="178.8" y="99.00" text-anchor="middle" class="value">100%</text>
+<rect x="205.8" y="376.25" width="30" height="38.75" rx="2" fill="#82919B"/>
+<path d="M 220.8 318.89 V 401.53 M 215.8 318.89 H 225.8 M 215.8 401.53 H 225.8" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="220.8" y="311.89" text-anchor="middle" class="value">12%</text>
+<text x="178.8" y="440" text-anchor="middle" class="tick">Clean sparse</text>
+<rect x="315.4" y="105.00" width="30" height="310.00" rx="2" fill="#006DAD"/>
+<path d="M 330.4 105.00 V 147.77 M 325.4 105.00 H 335.4 M 325.4 147.77 H 335.4" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="330.4" y="99.00" text-anchor="middle" class="value">100%</text>
+<rect x="357.4" y="105.00" width="30" height="310.00" rx="2" fill="#DC8C24"/>
+<path d="M 372.4 105.00 V 147.77 M 367.4 105.00 H 377.4 M 367.4 147.77 H 377.4" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="372.4" y="99.00" text-anchor="middle" class="value">100%</text>
+<rect x="399.4" y="389.17" width="30" height="25.83" rx="2" fill="#82919B"/>
+<path d="M 414.4 334.87 V 407.82 M 409.4 334.87 H 419.4 M 409.4 407.82 H 419.4" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="414.4" y="327.87" text-anchor="middle" class="value">8%</text>
+<text x="372.4" y="440" text-anchor="middle" class="tick">Clean clutter</text>
+<rect x="509.0" y="143.75" width="30" height="271.25" rx="2" fill="#006DAD"/>
+<path d="M 524.0 118.47 V 201.11 M 519.0 118.47 H 529.0 M 519.0 201.11 H 529.0" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="524.0" y="111.47" text-anchor="middle" class="value">88%</text>
+<rect x="551.0" y="234.17" width="30" height="180.83" rx="2" fill="#DC8C24"/>
+<path d="M 566.0 180.85 V 294.61 M 561.0 180.85 H 571.0 M 561.0 294.61 H 571.0" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="566.0" y="173.85" text-anchor="middle" class="value">58%</text>
+<rect x="593.0" y="376.25" width="30" height="38.75" rx="2" fill="#82919B"/>
+<path d="M 608.0 318.89 V 401.53 M 603.0 318.89 H 613.0 M 603.0 401.53 H 613.0" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="608.0" y="311.89" text-anchor="middle" class="value">12%</text>
+<text x="566.0" y="440" text-anchor="middle" class="tick">Appearance shift</text>
+<rect x="702.6" y="156.67" width="30" height="258.33" rx="2" fill="#006DAD"/>
+<path d="M 717.6 125.70 V 216.14 M 712.6 125.70 H 722.6 M 712.6 216.14 H 722.6" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="717.6" y="118.70" text-anchor="middle" class="value">83%</text>
+<rect x="744.6" y="117.92" width="30" height="297.08" rx="2" fill="#DC8C24"/>
+<path d="M 759.6 107.29 V 167.75 M 754.6 107.29 H 764.6 M 754.6 167.75 H 764.6" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="759.6" y="100.29" text-anchor="middle" class="value">96%</text>
+<rect x="786.6" y="402.08" width="30" height="12.92" rx="2" fill="#82919B"/>
+<path d="M 801.6 352.25 V 412.71 M 796.6 352.25 H 806.6 M 796.6 412.71 H 806.6" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="801.6" y="345.25" text-anchor="middle" class="value">4%</text>
+<text x="759.6" y="440" text-anchor="middle" class="tick">Occlusion</text>
+<rect x="896.2" y="247.08" width="30" height="167.92" rx="2" fill="#006DAD"/>
+<path d="M 911.2 191.46 V 306.27 M 906.2 191.46 H 916.2 M 906.2 306.27 H 916.2" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="911.2" y="184.46" text-anchor="middle" class="value">54%</text>
+<rect x="938.2" y="285.83" width="30" height="129.17" rx="2" fill="#DC8C24"/>
+<path d="M 953.2 225.39 V 339.15 M 948.2 225.39 H 958.2 M 948.2 339.15 H 958.2" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="953.2" y="218.39" text-anchor="middle" class="value">42%</text>
+<rect x="980.2" y="376.25" width="30" height="38.75" rx="2" fill="#82919B"/>
+<path d="M 995.2 318.89 V 401.53 M 990.2 318.89 H 1000.2 M 990.2 401.53 H 1000.2" stroke="#213845" fill="none" stroke-width="1.4"/>
+<text x="995.2" y="311.89" text-anchor="middle" class="value">12%</text>
+<text x="953.2" y="440" text-anchor="middle" class="tick">Shift + occlusion</text>
+<rect x="150" y="474" width="17" height="17" rx="2" fill="#006DAD"/>
+<text x="175" y="488" class="sub">SigLIP joint</text>
+<rect x="390" y="474" width="17" height="17" rx="2" fill="#DC8C24"/>
+<text x="415" y="488" class="sub">Classical matched</text>
+<rect x="660" y="474" width="17" height="17" rx="2" fill="#82919B"/>
+<text x="685" y="488" class="sub">Blind center</text>
+<text x="82" y="527" class="tick">Whiskers: pointwise 95% Wilson intervals. All methods and binding diagnostics are reported in RESULT_TABLES.md.</text></svg>

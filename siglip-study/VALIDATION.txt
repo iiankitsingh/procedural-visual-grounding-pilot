@@ -1,0 +1,6 @@
+Frozen extension hashes and benchmark v1 manifest verified.
+11 unit tests passed, including interruption/resumption and corruption tests.
+Completed original 120-scene protocol with execution-only extension in 929.848s, 3 CPU threads.
+Independent audit: 120 scenes x 9 crops, 840 predictions, every point/binding and 42 summary rows passed.
+Checkpoint audit: exact run identity and all 120 payload hashes; 1080 candidate and 840 prediction rows exactly reconstructed.
+Separate checkpoint-only resume produced four byte-identical CSVs (candidates, predictions, scores, summary); no second neural inference.

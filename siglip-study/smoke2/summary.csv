@@ -1,0 +1,15 @@
+condition,method,scenes,hits,hit_rate,wilson95_low,wilson95_high,mean_normalized_error,proposal_recalled,proposal_recall,target_cell_candidate_hit,correct_cells,target_cell_accuracy,correct_cell_given_proposal_recall_n,correct_cell_given_proposal_recall,point_hit_given_correct_cell_n,point_hit_given_correct_cell,binding_correct,binding_color_only_correct,binding_shape_only_correct,binding_neither_correct,binding_empty
+overall,siglip_joint,1,1,1.0,0.20654931437723745,1.0,0.0,1,1.0,1,1,1.0,1,1.0,1,1.0,1,0,0,0,0
+overall,siglip_color_text,1,1,1.0,0.20654931437723745,1.0,0.0,1,1.0,1,1,1.0,1,1.0,1,1.0,1,0,0,0,0
+overall,siglip_shape_text,1,0,0.0,0.0,0.7934506856227626,0.2282785671547122,1,1.0,1,0,0.0,0,0.0,0,,0,0,1,0,0
+overall,classical_matched,1,1,1.0,0.20654931437723745,1.0,0.0,1,1.0,1,1,1.0,1,1.0,1,1.0,1,0,0,0,0
+overall,image_only_rank,1,0,0.0,0.0,0.7934506856227626,0.3436265940792015,1,1.0,1,0,0.0,0,0.0,0,,0,0,1,0,0
+overall,text_only_rank,1,0,0.0,0.0,0.7934506856227626,0.25635937946613707,1,1.0,1,0,0.0,0,0.0,0,,0,0,0,0,1
+overall,blind_center,1,1,1.0,0.20654931437723745,1.0,0.020074879974774744,1,1.0,1,,,,,,,,,,,
+clean_sparse,siglip_joint,1,1,1.0,0.20654931437723745,1.0,0.0,1,1.0,1,1,1.0,1,1.0,1,1.0,1,0,0,0,0
+clean_sparse,siglip_color_text,1,1,1.0,0.20654931437723745,1.0,0.0,1,1.0,1,1,1.0,1,1.0,1,1.0,1,0,0,0,0
+clean_sparse,siglip_shape_text,1,0,0.0,0.0,0.7934506856227626,0.2282785671547122,1,1.0,1,0,0.0,0,0.0,0,,0,0,1,0,0
+clean_sparse,classical_matched,1,1,1.0,0.20654931437723745,1.0,0.0,1,1.0,1,1,1.0,1,1.0,1,1.0,1,0,0,0,0
+clean_sparse,image_only_rank,1,0,0.0,0.0,0.7934506856227626,0.3436265940792015,1,1.0,1,0,0.0,0,0.0,0,,0,0,1,0,0
+clean_sparse,text_only_rank,1,0,0.0,0.0,0.7934506856227626,0.25635937946613707,1,1.0,1,0,0.0,0,0.0,0,,0,0,0,0,1
+clean_sparse,blind_center,1,1,1.0,0.20654931437723745,1.0,0.020074879974774744,1,1.0,1,,,,,,,,,,,

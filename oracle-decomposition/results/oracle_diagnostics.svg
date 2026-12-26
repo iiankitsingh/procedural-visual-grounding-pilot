@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" role="img" aria-labelledby="t d">
+<title id="t">Fresh-seed oracle failure decomposition</title><desc id="d">Success and ranking failure counts for two fixed methods. Bank improves mostly rotation-only, but rotation plus occlusion leaves ranking misses.</desc>
+<rect width="1100" height="640" fill="#ffffff"/>
+<text x="42" y="40" font-family="Arial,sans-serif" font-weight="bold" font-size="30" fill="#203040">Where visual pointing fails</text>
+<text x="42" y="70" font-family="Arial,sans-serif" font-weight="normal" font-size="18" fill="#203040">Fresh replication • 1,152 matched synthetic scenes • fixed classical methods</text>
+<text x="42" y="117" font-family="Arial,sans-serif" font-weight="bold" font-size="22" fill="#203040">A. Complete outcome decomposition</text>
+<text x="42" y="168" font-family="Arial,sans-serif" font-weight="normal" font-size="18" fill="#203040">Canonical</text>
+<rect x="210" y="145" width="581.5104166666667" height="34" fill="#1e6477" rx="2"/>
+<rect x="791.5104166666667" y="145" width="177.79513888888889" height="34" fill="#e58638" rx="2"/>
+<rect x="969.3055555555557" y="145" width="5.347222222222222" height="34" fill="#b7a1d4" rx="2"/>
+<rect x="974.6527777777778" y="145" width="5.347222222222222" height="34" fill="#a2a9b2" rx="2"/>
+<text x="995" y="167" font-family="Arial,sans-serif" font-weight="bold" font-size="17" fill="#203040">75.5%</text>
+<text x="42" y="229" font-family="Arial,sans-serif" font-weight="normal" font-size="18" fill="#203040">Rotation bank</text>
+<rect x="210" y="206" width="711.8489583333333" height="34" fill="#1e6477" rx="2"/>
+<rect x="921.8489583333333" y="206" width="47.45659722222222" height="34" fill="#e58638" rx="2"/>
+<rect x="969.3055555555554" y="206" width="5.347222222222222" height="34" fill="#b7a1d4" rx="2"/>
+<rect x="974.6527777777776" y="206" width="5.347222222222222" height="34" fill="#a2a9b2" rx="2"/>
+<text x="995" y="228" font-family="Arial,sans-serif" font-weight="bold" font-size="17" fill="#203040">92.4%</text>
+<rect x="42" y="282" width="21" height="21" fill="#1e6477" rx="2"/>
+<text x="72" y="299" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">Hit</text>
+<rect x="180" y="282" width="21" height="21" fill="#e58638" rx="2"/>
+<text x="210" y="299" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">Ranking</text>
+<rect x="350" y="282" width="21" height="21" fill="#b7a1d4" rx="2"/>
+<text x="380" y="299" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">Point representation</text>
+<rect x="600" y="282" width="21" height="21" fill="#a2a9b2" rx="2"/>
+<text x="630" y="299" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">Extraction</text>
+<text x="42" y="340" font-family="Arial,sans-serif" font-weight="bold" font-size="22" fill="#203040">B. Rotation-bank hit and ranking misses by condition</text>
+<text x="42" y="385" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">Neither</text>
+<rect x="210" y="363" width="658.3680555555555" height="32" fill="#1e6477" rx="2"/>
+<rect x="868.3680555555555" y="363" width="2.326388888888889" height="32" fill="#e58638" rx="2"/>
+<rect x="870.6944444444445" y="363" width="4.652777777777778" height="32" fill="#b7a1d4" rx="2"/>
+<rect x="875.3472222222223" y="363" width="4.652777777777778" height="32" fill="#a2a9b2" rx="2"/>
+<text x="900" y="385" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">283/288 hits</text>
+<text x="42" y="435" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">Occlusion only</text>
+<rect x="210" y="413" width="653.7152777777777" height="32" fill="#1e6477" rx="2"/>
+<rect x="863.7152777777777" y="413" width="6.979166666666666" height="32" fill="#e58638" rx="2"/>
+<rect x="870.6944444444443" y="413" width="4.652777777777778" height="32" fill="#b7a1d4" rx="2"/>
+<rect x="875.3472222222222" y="413" width="4.652777777777778" height="32" fill="#a2a9b2" rx="2"/>
+<text x="900" y="435" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">281/288 hits</text>
+<text x="42" y="485" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">Rotation only</text>
+<rect x="210" y="463" width="660.6944444444445" height="32" fill="#1e6477" rx="2"/>
+<rect x="870.6944444444445" y="463" width="0.0" height="32" fill="#e58638" rx="2"/>
+<rect x="870.6944444444445" y="463" width="4.652777777777778" height="32" fill="#b7a1d4" rx="2"/>
+<rect x="875.3472222222223" y="463" width="4.652777777777778" height="32" fill="#a2a9b2" rx="2"/>
+<text x="900" y="485" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">284/288 hits</text>
+<text x="42" y="535" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">Both</text>
+<rect x="210" y="513" width="504.82638888888886" height="32" fill="#1e6477" rx="2"/>
+<rect x="714.8263888888889" y="513" width="155.86805555555557" height="32" fill="#e58638" rx="2"/>
+<rect x="870.6944444444445" y="513" width="4.652777777777778" height="32" fill="#b7a1d4" rx="2"/>
+<rect x="875.3472222222223" y="513" width="4.652777777777778" height="32" fill="#a2a9b2" rx="2"/>
+<text x="900" y="535" font-family="Arial,sans-serif" font-weight="normal" font-size="17" fill="#203040">217/288 hits</text>
+<text x="42" y="594" font-family="Arial,sans-serif" font-weight="bold" font-size="17" fill="#203040">All 4 cells: 284/288 have a viable candidate point. Combined rotation and occlusion: 67 ranking misses.</text>
+<text x="42" y="621" font-family="Arial,sans-serif" font-weight="normal" font-size="15" fill="#203040">Oracle labels are privileged diagnostics, not achievable model scores or real-world performance.</text>
+</svg>

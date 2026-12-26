@@ -1,0 +1,8 @@
+scene_id,method,cell,x,y
+dev-01-00-00,siglip_joint,4,61,60
+dev-01-00-00,siglip_color_text,4,61,60
+dev-01-00-00,siglip_shape_text,3,20,60
+dev-01-00-00,classical_matched,4,61,60
+dev-01-00-00,image_only_rank,2,108,20
+dev-01-00-00,text_only_rank,7,63,106
+dev-01-00-00,blind_center,-1,63,63

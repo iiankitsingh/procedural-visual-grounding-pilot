@@ -1,0 +1,15 @@
+{
+  "base_layouts": 72,
+  "candidate_rank_and_actual_prediction": "PASS",
+  "hierarchy": "PASS",
+  "numpy": "2.3.5",
+  "old_factorial_geometry_overlap": 0,
+  "old_image_overlap": 0,
+  "pillow": "13.0.0",
+  "predictions": 2304,
+  "python": "3.12.16",
+  "scenes": 1152,
+  "scipy": "1.17.0",
+  "summary_telescoping": "PASS",
+  "unique_images": 1152
+}

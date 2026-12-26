@@ -1,0 +1,8 @@
+scene_id,method,cell,x,y,split,condition,target_color,target_shape,visible_fraction,hit,pixel_error,normalized_error,proposal_recall,target_cell,target_cell_point_hit,correct_cell,binding
+dev-01-00-00,siglip_joint,4,61,60,dev,clean_sparse,red,circle,1.0,1,0.0,0.0,1,4,1,1,correct
+dev-01-00-00,siglip_color_text,4,61,60,dev,clean_sparse,red,circle,1.0,1,0.0,0.0,1,4,1,1,correct
+dev-01-00-00,siglip_shape_text,3,20,60,dev,clean_sparse,red,circle,1.0,0,41.0,0.2282785671547122,1,4,1,0,shape_only_correct
+dev-01-00-00,classical_matched,4,61,60,dev,clean_sparse,red,circle,1.0,1,0.0,0.0,1,4,1,1,correct
+dev-01-00-00,image_only_rank,2,108,20,dev,clean_sparse,red,circle,1.0,0,61.71709649683789,0.3436265940792015,1,4,1,0,shape_only_correct
+dev-01-00-00,text_only_rank,7,63,106,dev,clean_sparse,red,circle,1.0,0,46.04345773288535,0.25635937946613707,1,4,1,0,empty
+dev-01-00-00,blind_center,-1,63,63,dev,clean_sparse,red,circle,1.0,1,3.605551275463989,0.020074879974774744,1,4,1,,not_applicable
