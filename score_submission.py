@@ -13,7 +13,7 @@ import statistics
 import numpy as np
 from PIL import Image
 
-from grounding import SIZE, SPLITS, point_metrics, read_jsonl, wilson, write_csv
+from grounding import SIZE, SPLITS, point_metrics, wilson, write_csv
 
 SCHEMA_VERSION = 1
 FIELDS = ("scene_id", "pred_x", "pred_y")
@@ -31,9 +31,22 @@ def split_directory(dataset: Path, split: str) -> Path:
     return dataset / split
 
 
-def prompt_ids(dataset: Path, split: str) -> list[str]:
+def read_jsonl_payload(payload: bytes) -> list[dict]:
+    """Parse the captured manifest bytes used for both scoring and provenance."""
+    with io.StringIO(payload.decode("utf-8"), newline=None) as handle:
+        return [json.loads(line) for line in handle]
+
+
+def canonical_digest(value: object) -> str:
+    """Digest a compact, key-sorted ASCII JSON representation (no newline)."""
+    serialized = json.dumps(value, ensure_ascii=True, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(serialized.encode("ascii")).hexdigest()
+
+
+def prompt_ids(dataset: Path, split: str, payload: bytes | None = None) -> list[str]:
     """Read only the prompt manifest, not annotations or target masks."""
-    prompts = read_jsonl(split_directory(dataset, split) / "prompts.jsonl")
+    directory = split_directory(dataset, split)
+    prompts = read_jsonl_payload((directory / "prompts.jsonl").read_bytes() if payload is None else payload)
     ids = [row.get("scene_id") for row in prompts]
     if not ids or any(not isinstance(i, str) or not i for i in ids):
         raise SubmissionError("prompt manifest must contain nonempty scene IDs")
@@ -142,9 +155,10 @@ def validate_predictions(path: Path, expected_ids: list[str], payload: bytes | N
     return points
 
 
-def load_annotations(dataset: Path, split: str, expected_ids: list[str]) -> dict[str, dict]:
+def load_annotations(dataset: Path, split: str, expected_ids: list[str],
+                     payload: bytes | None = None) -> dict[str, dict]:
     directory = split_directory(dataset, split)
-    rows = read_jsonl(directory / "annotations.jsonl")
+    rows = read_jsonl_payload((directory / "annotations.jsonl").read_bytes() if payload is None else payload)
     by_id = {row["scene_id"]: row for row in rows}
     if len(by_id) != len(rows) or set(by_id) != set(expected_ids):
         raise SubmissionError("annotation manifest IDs do not match prompt manifest")
@@ -153,15 +167,22 @@ def load_annotations(dataset: Path, split: str, expected_ids: list[str]) -> dict
     return by_id
 
 
-def safe_mask(directory: Path, relative: str) -> np.ndarray:
+def mask_with_digest(directory: Path, relative: str) -> tuple[np.ndarray, str]:
+    """Read one visible mask and fingerprint the exact image bytes decoded."""
     path = (directory / relative).resolve()
     if Path(relative).is_absolute() or not path.is_relative_to(directory.resolve()):
         raise SubmissionError("visible-mask path escapes split directory")
-    with Image.open(path) as file:
+    payload = path.read_bytes()
+    with Image.open(io.BytesIO(payload)) as file:
         pixels = np.asarray(file)
     if pixels.shape != (SIZE, SIZE) or not np.isin(pixels, (0, 255)).all():
         raise SubmissionError(f"invalid binary mask: {relative}")
-    return pixels > 0
+    return pixels > 0, hashlib.sha256(payload).hexdigest()
+
+
+def safe_mask(directory: Path, relative: str) -> np.ndarray:
+    """Return the validated visible mask, preserving the original helper API."""
+    return mask_with_digest(directory, relative)[0]
 
 
 def aggregate(rows: list[dict]) -> dict[str, float | int]:
@@ -176,16 +197,20 @@ def aggregate(rows: list[dict]) -> dict[str, float | int]:
 
 def score_submission(dataset: Path, split: str, predictions: Path, output: Path) -> None:
     # Validate the whole submission against prompt-only IDs before reading any labels.
-    ids = prompt_ids(dataset, split)
+    directory = split_directory(dataset, split)
+    prompt_bytes = (directory / "prompts.jsonl").read_bytes()
+    ids = prompt_ids(dataset, split, prompt_bytes)
     prediction_bytes = predictions.read_bytes()
     points = validate_predictions(predictions, ids, prediction_bytes)
     ensure_new_output(output, dataset)
-    labels = load_annotations(dataset, split, ids)
-    directory = split_directory(dataset, split)
+    annotation_bytes = (directory / "annotations.jsonl").read_bytes()
+    labels = load_annotations(dataset, split, ids, annotation_bytes)
     records = []
+    mask_entries = []
     for identifier in ids:  # canonical ordering, independent of submission row order
         label = labels[identifier]
-        visible = safe_mask(directory, label["visible_mask"])
+        visible, mask_digest = mask_with_digest(directory, label["visible_mask"])
+        mask_entries.append({"scene_id": identifier, "sha256": mask_digest})
         tx, ty = label["target_point_xy"]
         if not (type(tx) is int and type(ty) is int and 0 <= tx < SIZE and 0 <= ty < SIZE
                 and visible[ty, tx]):
@@ -214,10 +239,21 @@ def score_submission(dataset: Path, split: str, predictions: Path, output: Path)
     write_csv(output / "scores.csv", records)
     write_csv(output / "summary.csv", summary)
     write_csv(output / "class_breakdown.csv", classes)
+    scoring_reference = {
+        "split": split,
+        "prompt_manifest_sha256": hashlib.sha256(prompt_bytes).hexdigest(),
+        "annotation_manifest_sha256": hashlib.sha256(annotation_bytes).hexdigest(),
+        "visible_masks_sha256": canonical_digest(mask_entries),
+        "visible_mask_count": len(mask_entries),
+    }
     metadata = {"schema_version": SCHEMA_VERSION, "split": split, "scenes": len(ids),
                 "prediction_sha256": hashlib.sha256(prediction_bytes).hexdigest(),
-                "prompt_manifest_sha256": hashlib.sha256(
-                    (directory / "prompts.jsonl").read_bytes()).hexdigest(),
+                "prompt_manifest_sha256": scoring_reference["prompt_manifest_sha256"],
+                "annotation_manifest_sha256": scoring_reference["annotation_manifest_sha256"],
+                "visible_masks_sha256": scoring_reference["visible_masks_sha256"],
+                "visible_mask_count": scoring_reference["visible_mask_count"],
+                "scoring_reference_sha256": canonical_digest(scoring_reference),
+                "scoring_reference_digest_version": 1,
                 "coordinates": "integer x,y pixels, top-left origin, inclusive 0..127",
                 "metric": "visible-mask hit, Euclidean error to visible reference point, normalized by image diagonal",
                 "uncertainty": "pointwise descriptive 95% Wilson interval",

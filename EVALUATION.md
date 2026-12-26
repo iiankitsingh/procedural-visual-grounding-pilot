@@ -60,7 +60,13 @@ The scorer produces:
 - `scores.csv`: per-scene point hit against the **visible** target mask, pixel distance to the visible reference point, distance normalized by image diagonal, and condition/class labels.
 - `summary.csv`: overall and per-condition counts, hit proportions, pointwise descriptive 95% Wilson ranges, mean and median normalized error, and median visible fraction.
 - `class_breakdown.csv`: color and shape strata within each condition and overall, with the same metrics and Wilson ranges.
-- `metadata.json`: schema version, split, number of scenes, exact submission and prompt-manifest SHA256 digests, coordinate convention and metric definitions.
+- `metadata.json`: schema version, split, number of scenes, exact submission and prompt-manifest SHA256 digests, coordinate convention and metric definitions. Additional reproducibility fields fingerprint the scoring references.
+
+### Reference-input fingerprints
+
+The scorer captures the exact prompt and annotation manifest bytes and visible-mask image bytes it actually reads. Metadata includes `annotation_manifest_sha256`, `visible_masks_sha256`, `visible_mask_count`, `scoring_reference_sha256` and `scoring_reference_digest_version` (currently 1). The mask digest is SHA-256 of the compact ASCII JSON array of objects `{"scene_id": "...", "sha256": "..."}` in canonical prompt-manifest order; each inner SHA-256 is of the original encoded visible-mask bytes. JSON serialization uses sorted keys, `ensure_ascii=True`, separators `(",", ":")` and no trailing newline. The reference digest uses the same serialization convention over the object with fields `split`, `prompt_manifest_sha256`, `annotation_manifest_sha256`, `visible_masks_sha256`, and `visible_mask_count`.
+
+The reference fingerprint is independent of prediction row order, prediction values and output location; it distinguishes scoring-reference snapshots that have identical prompt IDs but different annotation or mask bytes. It fingerprints the reference inputs used by the scoring calculation, not the entire RGB image dataset, model, or authorship of predictions. No independent-prediction, data-authenticity or public-benchmark performance guarantee is implied. Older schema-v1 reports can be regenerated with this scorer to include the additional fields; the input schema, metric formulas and score CSVs are unchanged. Annotation and mask bytes are still read only after the complete submission has been validated.
 
 The scorer reuses the original benchmark's `point_metrics` and `wilson` functions. It does not compare against a box or full (including occluded) shape. A miss on an occluder remains a miss. See the frozen README and protocol for experiment assumptions and limitations.
 

@@ -7,6 +7,10 @@ import subprocess
 import sys
 import tempfile
 import unittest
+
+import numpy as np
+from PIL import Image
+from grounding import SIZE, SPLITS
 from unittest.mock import patch
 
 from score_submission import (
@@ -166,6 +170,108 @@ class SubmissionTests(unittest.TestCase):
         score_submission(DATASET, "dev", p, out)
         first = read_csv(out/"summary.csv")[0]
         self.assertEqual((int(first["hits"]), int(first["scenes"])), (14, 108))
+
+    def make_reference_fixture(self, name, second_pixel=2, visible_fraction=0.5):
+        """Two ordinary synthetic reference variants, same prompt IDs and legal points."""
+        dataset = self.directory / name
+        part = dataset / "dev"
+        part.mkdir(parents=True)
+        prompts, labels = [], []
+        for i, condition in enumerate(SPLITS["dev"][2]):
+            sid = f"fixture-{i}"
+            prompts.append({"scene_id": sid, "image": sid + ".png", "prompt": "Point to the red circle."})
+            labels.append({"scene_id": sid, "split": "dev", "visible_mask": sid + ".png",
+                           "target_point_xy": [1, 1], "condition": condition,
+                           "target_color": "red", "target_shape": "circle",
+                           "visible_fraction": visible_fraction})
+            mask = np.zeros((SIZE, SIZE), dtype=np.uint8)
+            mask[1, 1] = 255
+            p = second_pixel if i == 0 else 2
+            mask[p, p] = 255
+            Image.fromarray(mask).save(part / (sid + ".png"))
+        for path, rows in (("prompts.jsonl", prompts), ("annotations.jsonl", labels)):
+            (part / path).write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+        return dataset, prompts, labels
+
+    def independent_reference_fields(self, dataset, split):
+        part = dataset / split
+        prompts = [json.loads(line) for line in (part/"prompts.jsonl").read_text().splitlines()]
+        ann = {r["scene_id"]: r for r in (json.loads(line) for line in (part/"annotations.jsonl").read_text().splitlines())}
+        sha = lambda b: hashlib.sha256(b).hexdigest()
+        digest = lambda v: sha(json.dumps(v, sort_keys=True, ensure_ascii=True, separators=(",", ":")).encode("ascii"))
+        pairs = [{"scene_id": r["scene_id"], "sha256": sha((part/ann[r["scene_id"]]["visible_mask"]).read_bytes())}
+                 for r in prompts]
+        reference = {"split": split, "prompt_manifest_sha256": sha((part/"prompts.jsonl").read_bytes()),
+                     "annotation_manifest_sha256": sha((part/"annotations.jsonl").read_bytes()),
+                     "visible_masks_sha256": digest(pairs), "visible_mask_count": len(pairs)}
+        return {**reference, "scoring_reference_sha256": digest(reference), "scoring_reference_digest_version": 1}
+
+    def fixture_report(self, dataset, prompts, name, reverse=False):
+        prediction = self.directory / (name + ".csv")
+        prediction.write_text("scene_id,pred_x,pred_y\n" + "".join(
+            f'{r["scene_id"]},2,2\n' for r in (reversed(prompts) if reverse else prompts)), encoding="utf-8")
+        out = self.directory / (name + "-report")
+        score_submission(dataset, "dev", prediction, out)
+        return json.loads((out/"metadata.json").read_text()), read_csv(out/"summary.csv")
+
+    def test_reference_digest_distinguishes_valid_mask_variants(self):
+        a, prompts, _ = self.make_reference_fixture("one", second_pixel=2)
+        b, _, _ = self.make_reference_fixture("two", second_pixel=3)
+        ra, sa = self.fixture_report(a, prompts, "one-p")
+        rb, sb = self.fixture_report(b, prompts, "two-p")
+        self.assertEqual((int(sa[0]["hits"]), int(sb[0]["hits"])), (2, 1))
+        for old_field in ("prediction_sha256", "prompt_manifest_sha256", "annotation_manifest_sha256"):
+            self.assertEqual(ra[old_field], rb[old_field])
+        self.assertNotEqual(ra["visible_masks_sha256"], rb["visible_masks_sha256"])
+        self.assertNotEqual(ra["scoring_reference_sha256"], rb["scoring_reference_sha256"])
+        for dataset, result in ((a,ra), (b,rb)):
+            expected = self.independent_reference_fields(dataset,"dev")
+            self.assertEqual({k:result[k] for k in expected}, expected)
+
+    def test_reference_digest_distinguishes_annotation_variants(self):
+        a, prompts, _ = self.make_reference_fixture("anno-one", visible_fraction=0.5)
+        b, _, _ = self.make_reference_fixture("anno-two", visible_fraction=0.75)
+        ra, _ = self.fixture_report(a, prompts, "anno-one-p")
+        rb, _ = self.fixture_report(b, prompts, "anno-two-p")
+        self.assertEqual(ra["visible_masks_sha256"], rb["visible_masks_sha256"])
+        self.assertNotEqual(ra["annotation_manifest_sha256"], rb["annotation_manifest_sha256"])
+        self.assertNotEqual(ra["scoring_reference_sha256"], rb["scoring_reference_sha256"])
+
+    def test_reference_fingerprint_independent_of_prediction_order(self):
+        a, prompts, _ = self.make_reference_fixture("order")
+        first, sa = self.fixture_report(a,prompts,"order-first")
+        last, sb = self.fixture_report(a,prompts,"order-last",reverse=True)
+        self.assertNotEqual(first["prediction_sha256"],last["prediction_sha256"])
+        self.assertEqual(first["scoring_reference_sha256"],last["scoring_reference_sha256"])
+        self.assertEqual(sa,sb)
+
+    def test_invalid_submission_still_reads_no_annotation_or_mask_bytes(self):
+        dataset, _, _ = self.make_reference_fixture("prompt-only-invalid")
+        bad = self.csv("scene_id,pred_x,pred_y\nunknown,2,2\n")
+        reads = []
+        original = Path.read_bytes
+        def capture(path):
+            reads.append(path.resolve())
+            return original(path)
+        out = self.directory / "prompt-only-invalid-report"
+        with patch.object(Path, "read_bytes", capture), self.assertRaises(SubmissionError):
+            score_submission(dataset, "dev", bad, out)
+        self.assertEqual(set(reads), {bad.resolve(), (dataset/"dev"/"prompts.jsonl").resolve()})
+        self.assertFalse(out.exists())
+
+    def test_manifest_and_mask_bytes_read_once_per_report(self):
+        dataset, prompts, labels = self.make_reference_fixture("read-once")
+        reads = []
+        original = Path.read_bytes
+        def capture(path):
+            reads.append(path.resolve())
+            return original(path)
+        with patch.object(Path, "read_bytes", capture):
+            self.fixture_report(dataset,prompts,"capture")
+        expected = [dataset/"dev"/"prompts.jsonl", dataset/"dev"/"annotations.jsonl"]
+        expected.extend(dataset/"dev"/r["visible_mask"] for r in labels)
+        for path in expected:
+            self.assertEqual(reads.count(path.resolve()),1,str(path))
 
     def test_output_protection_and_cli_failure(self):
         output = self.directory / "template.csv"
