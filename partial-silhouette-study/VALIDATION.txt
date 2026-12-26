@@ -1,0 +1,14 @@
+PROTOCOL.md: OK
+experiment.py: OK
+test_experiment.py: OK
+test_iou (test_experiment.Tests.test_iou) ... ok
+test_nonempty (test_experiment.Tests.test_nonempty) ... ok
+test_trim_left_and_right (test_experiment.Tests.test_trim_left_and_right) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+Independent audit passed: 1,152 image/mask hashes, 3,456 immutable predictions/hits, 72 complete base layouts and all summary counts.
+Independent audit passed: 1,152 image/mask hashes, 3,456 immutable predictions/hits, 72 complete base layouts and all summary counts.
+Byte-identical fresh regeneration, prediction, scoring, summary replay confirmed.
