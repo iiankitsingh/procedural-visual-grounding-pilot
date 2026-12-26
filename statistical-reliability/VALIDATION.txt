@@ -1,0 +1,12 @@
+Independent audit: paired counts, 144 layout effects, source hashes, simulated count granularity and SE ratio verified.
+test_bootstrap_constant (test_analysis.Tests.test_bootstrap_constant) ... ok
+test_invalid_design (test_analysis.Tests.test_invalid_design) ... ok
+test_pair (test_analysis.Tests.test_pair) ... ok
+test_simulation_replays (test_analysis.Tests.test_simulation_replays) ... ok
+test_strata_fixed (test_analysis.Tests.test_strata_fixed) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.067s
+
+OK
+Second exact execution: results.json and layout_effects.csv byte-identical.
