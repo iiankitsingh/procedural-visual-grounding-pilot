@@ -1,0 +1,16 @@
+{
+  "geometry_overlap": 0,
+  "image_overlap": 0,
+  "new_images": 1008,
+  "new_layouts": 72,
+  "prior_counts": {
+    "dataset/dev/annotations.jsonl": 108,
+    "dataset/test/annotations.jsonl": 450,
+    "factorial-extension/results/dev_annotations.jsonl": 576,
+    "factorial-extension/results/test_annotations.jsonl": 1152,
+    "oracle-decomposition/results/annotations.jsonl": 1152,
+    "partial-silhouette-study/results/annotations.jsonl": 1152
+  },
+  "unique_prior_geometry": 252,
+  "unique_prior_images": 4590
+}

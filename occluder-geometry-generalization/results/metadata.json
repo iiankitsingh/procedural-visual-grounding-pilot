@@ -1,0 +1,11 @@
+{
+  "arch": "x86_64",
+  "bootstrap_seed": 2026122710,
+  "master_seed": 2026122709,
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "source_commit": "b68dbd320f0b577590a871d86865db0a059c2b00",
+  "system": "Linux"
+}

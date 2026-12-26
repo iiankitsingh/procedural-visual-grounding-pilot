@@ -1,0 +1,27 @@
+Protocol and source frozen locally before initial generation:
+fbc4fbb66d4bd3903e4f68cbacf9a6e95f75923ce8039be87e28854ff054f285  PROTOCOL.md
+359b3617251388070705097d320932b711f8661fab9b3ab4f87877bfdd9ec371  experiment.py
+671b846262561264365e592a09b614cf4cf6ca9b8a866cad288b0aabcd644335  audit.py
+6d802d839fc142028235e7b8067f273115c8019d4559c934a4f8a5f9f4468710  test_experiment.py
+
+Initial frozen run completed successfully, including independent audit; the computer restarted during the second replay and temporary files were lost. All four frozen files were restored byte-for-byte and verified against the original hashes before two fresh complete replays in a persistent workspace. The published partial-silhouette baseline source was also restored to its exact frozen SHA, 2034aaaba188fc2589936e72b3b721bbd3444fcc1b2d58d788ff7ce232076f24. No methods or seeds were changed. The earlier partial-study manifest's published image/geometry SHA pairs were staged from the pinned public GitHub file (only those two fields were needed); the other prior annotation manifests were staged from the published repository copies. The reproduction command uses the full pinned repository.
+
+Replays:
+- python -B -m unittest -v: 4 tests passed after restoration, matching original test outcome.
+- experiment.py generate/predict/score/summarize completed twice using one CPU thread per replay.
+- audit.py passed independently for both replays: 1008 image/full/visible hashes, 72 fresh geometry digests, balanced references, exact target reconstruction and direct geometry membership, unchanged distractors, integer centroid reference, 3024 point hits/errors, 28 paired summary strata.
+- make_figure.py generated the same chart for both replays.
+- diff -qr ../run-a/results ../run-b/results: exit 0, no differences across all nine compact result files.
+- Source protocol and baseline hashes verified. Previous experiments untouched.
+No paid API, external image downloads, GPU, or real-model inference.
+
+Retained result file SHA-256:
+312f6a3cb5590ec3b7ebf729b67e8222c5f5b2b8a8b862585c1062a9afccbb4a  PREDICTIONS.sha256
+cfc8263a75e4adf003513f4f13c656d5ac4a2d40f42e041f85482f63b22edb31  annotations.jsonl
+291b0d88daf6a4956231708984553694963954ecc290200648ee8c1d95644ae7  disjointness.json
+67e3957a62b49b8bebc371571e6d609c4a82c6bc4975bac17526984a9fbad6dd  metadata.json
+a7e16a593b68abf276fb48d1d9e569eb861b728c7dd6fa4d2b7dbc9667a2da8e  paired_effects.svg
+6589b84a3e1e8278925506cbc7331e59e836b065d238745f34868010b29451ec  predictions.csv
+0e11dd7e7a06ff6c8298e189f996f347e0ced7308d43af9887803009b3047a4d  prompts.jsonl
+81346bfdbb864c81a5c3f9b0445bf39cb3e423e4e11014a9e355a542aa96fef6  scores.csv
+002e46347a21e10f93aef284d3bc317ce830bcce96a3ffbf2a5febfe029c4ec8  summary.csv

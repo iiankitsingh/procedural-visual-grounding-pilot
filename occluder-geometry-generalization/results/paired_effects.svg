@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<rect width="960" height="480" fill="#fff"/>
+<text x="26" y="32" font-family="sans-serif" font-size="20" font-weight="bold" fill="#13263c">Frozen partial bank minus rotation bank</text>
+<text x="26" y="57" font-family="sans-serif" font-size="14" fill="#52677c">Paired hit-rate difference, with descriptive 95% layout-cluster intervals</text>
+<line x1="190.0" y1="80" x2="190.0" y2="410" stroke="#dfe6eb" stroke-width="1"/>
+<text x="190.0" y="434" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#52677c">-40</text>
+<line x1="280.0" y1="80" x2="280.0" y2="410" stroke="#dfe6eb" stroke-width="1"/>
+<text x="280.0" y="434" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#52677c">-30</text>
+<line x1="370.0" y1="80" x2="370.0" y2="410" stroke="#dfe6eb" stroke-width="1"/>
+<text x="370.0" y="434" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#52677c">-20</text>
+<line x1="460.0" y1="80" x2="460.0" y2="410" stroke="#dfe6eb" stroke-width="1"/>
+<text x="460.0" y="434" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#52677c">-10</text>
+<line x1="550" y1="80" x2="550" y2="410" stroke="#26445d" stroke-width="2"/>
+<text x="550" y="434" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#52677c">+0</text>
+<line x1="640.0" y1="80" x2="640.0" y2="410" stroke="#dfe6eb" stroke-width="1"/>
+<text x="640.0" y="434" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#52677c">+10</text>
+<line x1="730.0" y1="80" x2="730.0" y2="410" stroke="#dfe6eb" stroke-width="1"/>
+<text x="730.0" y="434" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#52677c">+20</text>
+<line x1="820.0" y1="80" x2="820.0" y2="410" stroke="#dfe6eb" stroke-width="1"/>
+<text x="820.0" y="434" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#52677c">+30</text>
+<text x="25" y="108" font-size="14" font-family="sans-serif" fill="#13263c">None</text>
+<line x1="412.500" y1="104" x2="512.500" y2="104" stroke="#bb4251" stroke-width="3"/>
+<line x1="412.500" y1="98" x2="412.500" y2="110" stroke="#bb4251" stroke-width="2"/>
+<line x1="512.500" y1="98" x2="512.500" y2="110" stroke="#bb4251" stroke-width="2"/>
+<circle cx="462.500" cy="104" r="5.8" fill="#bb4251"/>
+<text x="925" y="108" text-anchor="end" font-size="13" font-family="sans-serif" fill="#bb4251">-9.72 pp</text>
+<text x="25" y="149" font-size="14" font-family="sans-serif" fill="#13263c">Vertical edge</text>
+<line x1="687.500" y1="145" x2="812.500" y2="145" stroke="#157f62" stroke-width="3"/>
+<line x1="687.500" y1="139" x2="687.500" y2="151" stroke="#157f62" stroke-width="2"/>
+<line x1="812.500" y1="139" x2="812.500" y2="151" stroke="#157f62" stroke-width="2"/>
+<circle cx="750.000" cy="145" r="5.8" fill="#157f62"/>
+<text x="925" y="149" text-anchor="end" font-size="13" font-family="sans-serif" fill="#157f62">+22.22 pp</text>
+<text x="25" y="190" font-size="14" font-family="sans-serif" fill="#13263c">Horizontal edge</text>
+<line x1="293.750" y1="186" x2="425.000" y2="186" stroke="#bb4251" stroke-width="3"/>
+<line x1="293.750" y1="180" x2="293.750" y2="192" stroke="#bb4251" stroke-width="2"/>
+<line x1="425.000" y1="180" x2="425.000" y2="192" stroke="#bb4251" stroke-width="2"/>
+<circle cx="362.500" cy="186" r="5.8" fill="#bb4251"/>
+<text x="925" y="190" text-anchor="end" font-size="13" font-family="sans-serif" fill="#bb4251">-20.83 pp</text>
+<text x="25" y="231" font-size="14" font-family="sans-serif" fill="#13263c">Diagonal x+y</text>
+<line x1="362.500" y1="227" x2="506.250" y2="227" stroke="#bb4251" stroke-width="3"/>
+<line x1="362.500" y1="221" x2="362.500" y2="233" stroke="#bb4251" stroke-width="2"/>
+<line x1="506.250" y1="221" x2="506.250" y2="233" stroke="#bb4251" stroke-width="2"/>
+<circle cx="437.500" cy="227" r="5.8" fill="#bb4251"/>
+<text x="925" y="231" text-anchor="end" font-size="13" font-family="sans-serif" fill="#bb4251">-12.50 pp</text>
+<text x="25" y="272" font-size="14" font-family="sans-serif" fill="#13263c">Diagonal x−y</text>
+<line x1="243.750" y1="268" x2="400.000" y2="268" stroke="#bb4251" stroke-width="3"/>
+<line x1="243.750" y1="262" x2="243.750" y2="274" stroke="#bb4251" stroke-width="2"/>
+<line x1="400.000" y1="262" x2="400.000" y2="274" stroke="#bb4251" stroke-width="2"/>
+<circle cx="325.000" cy="268" r="5.8" fill="#bb4251"/>
+<text x="925" y="272" text-anchor="end" font-size="13" font-family="sans-serif" fill="#bb4251">-25.00 pp</text>
+<text x="25" y="313" font-size="14" font-family="sans-serif" fill="#13263c">Central band</text>
+<line x1="412.500" y1="309" x2="531.250" y2="309" stroke="#bb4251" stroke-width="3"/>
+<line x1="412.500" y1="303" x2="412.500" y2="315" stroke="#bb4251" stroke-width="2"/>
+<line x1="531.250" y1="303" x2="531.250" y2="315" stroke="#bb4251" stroke-width="2"/>
+<circle cx="475.000" cy="309" r="5.8" fill="#bb4251"/>
+<text x="925" y="313" text-anchor="end" font-size="13" font-family="sans-serif" fill="#bb4251">-8.33 pp</text>
+<text x="25" y="354" font-size="14" font-family="sans-serif" fill="#13263c">Centered disk</text>
+<line x1="312.500" y1="350" x2="456.250" y2="350" stroke="#bb4251" stroke-width="3"/>
+<line x1="312.500" y1="344" x2="312.500" y2="356" stroke="#bb4251" stroke-width="2"/>
+<line x1="456.250" y1="344" x2="456.250" y2="356" stroke="#bb4251" stroke-width="2"/>
+<circle cx="387.500" cy="350" r="5.8" fill="#bb4251"/>
+<text x="925" y="354" text-anchor="end" font-size="13" font-family="sans-serif" fill="#bb4251">-18.06 pp</text>
+<text x="25" y="395" font-size="14" font-family="sans-serif" fill="#13263c">All alternate</text>
+<line x1="346.250" y1="391" x2="443.750" y2="391" stroke="#bb4251" stroke-width="3"/>
+<line x1="346.250" y1="385" x2="346.250" y2="397" stroke="#bb4251" stroke-width="2"/>
+<line x1="443.750" y1="385" x2="443.750" y2="397" stroke="#bb4251" stroke-width="2"/>
+<circle cx="397.500" cy="391" r="5.8" fill="#bb4251"/>
+<text x="925" y="395" text-anchor="end" font-size="13" font-family="sans-serif" fill="#bb4251">-16.94 pp</text>
+<text x="550" y="459" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#52677c">Percentage points; zero denotes no difference</text></svg>
