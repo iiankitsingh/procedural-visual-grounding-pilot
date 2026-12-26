@@ -1,0 +1,10 @@
+Frozen source protocol before inference; exact FROZEN.sha256 preserved.
+Three pre-run unit tests passed; three post-run unit tests passed.
+Official model provenance file byte-identical to earlier frozen model provenance. All seven model files verified size and SHA-256; safetensors 812672320 bytes.
+Full fresh CPU inference: 108 images, 9 crops/image, 18 prompt scores/crop; last scene 815.6s; 3 threads, Linux x86_64. No run interruption, no tuning on held-out results.
+PASS: 108 images, masks and checkpoints; 864 query/method ranks; 1728 held-out decisions; four exact dev cutoffs; 18 summaries; 54 negative strata; 3000 bootstrap draws.
+Fresh fixtures re-generated; source verified; checkpoint replay used stored actual model output and did not re-run the encoder.
+PASS: 108 images, masks and checkpoints; 864 query/method ranks; 1728 held-out decisions; four exact dev cutoffs; 18 summaries; 54 negative strata; 3000 bootstrap draws.
+EXACT REPLAY: all result files and 108 checkpoints byte identical (diff -qr returned no differences; checkpoint replay log empty).
+SVG evidence figure parsed as valid XML; no external images or metadata.
+Limit: neural inference was executed only once, not independently twice; output auditing and scoring replay are independent checks.

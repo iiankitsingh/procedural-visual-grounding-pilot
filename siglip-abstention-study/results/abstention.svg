@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 530" role="img" aria-labelledby="ttl desc"><title id="ttl">Correct pointing and absent-query rejection</title><desc id="desc">Held-out 72 present and 216 absent queries, two matched scene conditions. Thresholds calibrated on development only.</desc><rect width="1000" height="530" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#14283b">
+<text x="35" y="42" font-size="26" font-weight="bold">Can a ranker abstain when the target is absent?</text>
+<text x="35" y="72" font-size="15">72 present · 216 absent queries · thresholds selected only on development</text>
+<line x1="270" y1="100" x2="270" y2="437" stroke="#e0e5eb"/><text x="270" y="458" font-size="12" text-anchor="middle">0%</text>
+<line x1="390" y1="100" x2="390" y2="437" stroke="#e0e5eb"/><text x="390" y="458" font-size="12" text-anchor="middle">20%</text>
+<line x1="510" y1="100" x2="510" y2="437" stroke="#e0e5eb"/><text x="510" y="458" font-size="12" text-anchor="middle">40%</text>
+<line x1="630" y1="100" x2="630" y2="437" stroke="#e0e5eb"/><text x="630" y="458" font-size="12" text-anchor="middle">60%</text>
+<line x1="750" y1="100" x2="750" y2="437" stroke="#e0e5eb"/><text x="750" y="458" font-size="12" text-anchor="middle">80%</text>
+<line x1="870" y1="100" x2="870" y2="437" stroke="#e0e5eb"/><text x="870" y="458" font-size="12" text-anchor="middle">100%</text>
+<text x="35" y="131" font-size="15">SigLIP always</text>
+<rect x="270" y="112" width="475.000" height="15" rx="2" fill="#1c73b6"/><text x="751.000" y="124" font-size="12">79.2%</text>
+<rect x="270" y="131" width="0.000" height="15" rx="2" fill="#e58a35"/><text x="276.000" y="143" font-size="12">0.0%</text>
+<text x="35" y="185" font-size="15">SigLIP max cutoff</text>
+<rect x="270" y="166" width="325.000" height="15" rx="2" fill="#1c73b6"/><text x="601.000" y="178" font-size="12">54.2%</text>
+<rect x="270" y="185" width="544.444" height="15" rx="2" fill="#e58a35"/><text x="820.444" y="197" font-size="12">90.7%</text>
+<text x="35" y="239" font-size="15">SigLIP margin cutoff</text>
+<rect x="270" y="220" width="241.667" height="15" rx="2" fill="#1c73b6"/><text x="517.667" y="232" font-size="12">40.3%</text>
+<rect x="270" y="239" width="575.000" height="15" rx="2" fill="#e58a35"/><text x="851.000" y="251" font-size="12">95.8%</text>
+<text x="35" y="293" font-size="15">Classical always</text>
+<rect x="270" y="274" width="500.000" height="15" rx="2" fill="#1c73b6"/><text x="776.000" y="286" font-size="12">83.3%</text>
+<rect x="270" y="293" width="0.000" height="15" rx="2" fill="#e58a35"/><text x="276.000" y="305" font-size="12">0.0%</text>
+<text x="35" y="347" font-size="15">Classical max cutoff</text>
+<rect x="270" y="328" width="408.333" height="15" rx="2" fill="#1c73b6"/><text x="684.333" y="340" font-size="12">68.1%</text>
+<rect x="270" y="347" width="586.111" height="15" rx="2" fill="#e58a35"/><text x="862.111" y="359" font-size="12">97.7%</text>
+<text x="35" y="401" font-size="15">Classical margin cutoff</text>
+<rect x="270" y="382" width="441.667" height="15" rx="2" fill="#1c73b6"/><text x="717.667" y="394" font-size="12">73.6%</text>
+<rect x="270" y="401" width="130.556" height="15" rx="2" fill="#e58a35"/><text x="406.556" y="413" font-size="12">21.8%</text>
+<rect x="270" y="483" width="16" height="13" fill="#1c73b6"/><text x="292" y="494" font-size="14">Correct present pointing</text><rect x="530" y="483" width="16" height="13" fill="#e58a35"/><text x="552" y="494" font-size="14">Absent rejection</text>
+</g></svg>
