@@ -1,0 +1,79 @@
+{
+  "clipping_sensitivity": [
+    {
+      "id": "inventor_windows_60",
+      "outcomes": {
+        "10": {
+          "center_hit": false,
+          "reachable": false,
+          "robust_center": false,
+          "strict_center_hit": false,
+          "strict_reachable": false
+        },
+        "100": {
+          "center_hit": false,
+          "reachable": false,
+          "robust_center": false,
+          "strict_center_hit": false,
+          "strict_reachable": false
+        },
+        "1000": {
+          "center_hit": true,
+          "reachable": true,
+          "robust_center": true,
+          "strict_center_hit": true,
+          "strict_reachable": true
+        },
+        "20": {
+          "center_hit": false,
+          "reachable": false,
+          "robust_center": false,
+          "strict_center_hit": false,
+          "strict_reachable": false
+        },
+        "200": {
+          "center_hit": false,
+          "reachable": false,
+          "robust_center": false,
+          "strict_center_hit": false,
+          "strict_reachable": false
+        },
+        "50": {
+          "center_hit": false,
+          "reachable": false,
+          "robust_center": false,
+          "strict_center_hit": false,
+          "strict_reachable": false
+        },
+        "500": {
+          "center_hit": true,
+          "reachable": true,
+          "robust_center": false,
+          "strict_center_hit": true,
+          "strict_reachable": true
+        }
+      }
+    }
+  ],
+  "float_disagreement_count": 0,
+  "float_disagreements": [],
+  "invalid": [
+    {
+      "bbox": [
+        135,
+        -1,
+        151,
+        19
+      ],
+      "id": "inventor_windows_60",
+      "img_size": [
+        3840,
+        1080
+      ],
+      "reason": "not wholly in bounds or malformed"
+    }
+  ],
+  "raw_records": 1581,
+  "revision": "210e78d3844251110bff86c95835ebd37a6930fa",
+  "valid_records": 1580
+}
