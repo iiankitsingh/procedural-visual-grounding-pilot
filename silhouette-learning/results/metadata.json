@@ -1,0 +1,17 @@
+{
+  "architecture": "arm64",
+  "full_mask_cross_split_overlap": 0,
+  "model_iterations": [
+    165,
+    992
+  ],
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "python": "3.12.15",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "test_bases": 360,
+  "test_records": 1440,
+  "train_records_per_model": 1200,
+  "training_bases": 600
+}

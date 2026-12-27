@@ -1,0 +1,5 @@
+condition,n,canonical_correct,clean_correct,augmented_correct,gains,losses,delta_pp,low_pp,high_pp,normalized_seen,visible_min,visible_max
+clean,360,162,360,360,0,0,0.0,0.0,0.0,200,1.0,1.0
+vertical,360,35,171,355,185,1,51.111111,47.5,54.722222,110,0.57142857,0.77593361
+horizontal,360,78,162,195,38,5,9.166667,6.388889,11.944444,7,0.58285714,0.76756757
+diagonal,360,160,169,187,49,31,5.0,0.833333,9.166667,0,0.58515284,0.75873016
