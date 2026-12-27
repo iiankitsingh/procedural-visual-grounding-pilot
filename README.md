@@ -108,3 +108,7 @@ Eight unit tests cover scene determinism, split separation, prompt uniqueness an
 ### Learning exact synthetic silhouettes
 
 [Occlusion augmentation diagnostic](silhouette-learning/README.md) uses 600 fresh training and 360 held-out base silhouettes with four paired conditions. Training with vertical truncation improves matched vertical classification from 171/360 to 355/360, but horizontal and diagonal gains are +9.17 and +5.00 percentage points. Exact normalized-mask overlap is disclosed; 4 focused and 32 original tests, exact Mac replay and unchanged original archive. Exact-mask classification only, not end-to-end visual grounding.
+
+### Equal-budget augmentation diversity
+
+[Directional augmentation transfer](silhouette-orientation-transfer/README.md) compares three equal-training-budget classifiers on 720 fresh training and 360 held-out bases. On four oblique directions not used in training, mixed-direction augmentation improves accuracy from 839/1,440 to 1,330/1,440 (+34.10 pp), while vertical-only accuracy drops 2.78 pp under diverse training. No exact normalized feature overlap on the primary oblique subset. Exact-mask classification diagnostic, four focused and 32 original tests, identical Mac replay.
