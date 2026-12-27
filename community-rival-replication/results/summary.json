@@ -1,0 +1,317 @@
+{
+  "archive": {
+    "candidate_rows": 1338,
+    "exact_both_layouts": 17,
+    "exact_both_reversals": 60,
+    "exact_mask_hits": 220,
+    "exact_mask_layout_hits": 55,
+    "failure_by_exact_hit": {
+      "extraction": {
+        "hit": 2,
+        "miss": 0
+      },
+      "hit": {
+        "hit": 217,
+        "miss": 0
+      },
+      "point": {
+        "hit": 0,
+        "miss": 2
+      },
+      "ranking": {
+        "hit": 1,
+        "miss": 66
+      }
+    },
+    "layouts": 72,
+    "nonviable_score_unchanged": 67,
+    "original_hits": 217,
+    "overlap_oracle": 286,
+    "paired_appearance_rows": 288,
+    "point_oracle": 284,
+    "regenerated_unique_images": 576,
+    "reversal_layouts": 18,
+    "strict_reversals": 67,
+    "ties_after": 0,
+    "ties_before": 0,
+    "undefined_margins_after": 4,
+    "undefined_margins_before": 4,
+    "viable_score_falls": 67
+  },
+  "area_matched": {
+    "circle_hits": 21,
+    "max_relative_mismatch": "28/249",
+    "median_relative_mismatch": "13/290",
+    "n": 120
+  },
+  "paired_bootstrap": {
+    "draws": 2000,
+    "effect": "97/120",
+    "hi": "7/8",
+    "layouts": 120,
+    "lo": "11/15",
+    "strata": 6
+  },
+  "rivals": {
+    "0000": {
+      "all": {
+        "both": 120,
+        "circle_hits": 120,
+        "circle_only": 0,
+        "n": 120,
+        "neither": 0,
+        "triangle_hits": 120,
+        "triangle_only": 0
+      },
+      "blue": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "cyan": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "green": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "purple": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "red": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "yellow": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      }
+    },
+    "0001": {
+      "all": {
+        "both": 120,
+        "circle_hits": 120,
+        "circle_only": 0,
+        "n": 120,
+        "neither": 0,
+        "triangle_hits": 120,
+        "triangle_only": 0
+      },
+      "blue": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "cyan": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "green": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "purple": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "red": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "yellow": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      }
+    },
+    "1000": {
+      "all": {
+        "both": 120,
+        "circle_hits": 120,
+        "circle_only": 0,
+        "n": 120,
+        "neither": 0,
+        "triangle_hits": 120,
+        "triangle_only": 0
+      },
+      "blue": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "cyan": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "green": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "purple": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "red": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      },
+      "yellow": {
+        "both": 20,
+        "circle_hits": 20,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 0
+      }
+    },
+    "1001": {
+      "all": {
+        "both": 19,
+        "circle_hits": 19,
+        "circle_only": 0,
+        "n": 120,
+        "neither": 4,
+        "triangle_hits": 116,
+        "triangle_only": 97
+      },
+      "blue": {
+        "both": 2,
+        "circle_hits": 2,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 1,
+        "triangle_hits": 19,
+        "triangle_only": 17
+      },
+      "cyan": {
+        "both": 5,
+        "circle_hits": 5,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 1,
+        "triangle_hits": 19,
+        "triangle_only": 14
+      },
+      "green": {
+        "both": 3,
+        "circle_hits": 3,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 17
+      },
+      "purple": {
+        "both": 3,
+        "circle_hits": 3,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 0,
+        "triangle_hits": 20,
+        "triangle_only": 17
+      },
+      "red": {
+        "both": 2,
+        "circle_hits": 2,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 1,
+        "triangle_hits": 19,
+        "triangle_only": 17
+      },
+      "yellow": {
+        "both": 4,
+        "circle_hits": 4,
+        "circle_only": 0,
+        "n": 20,
+        "neither": 1,
+        "triangle_hits": 19,
+        "triangle_only": 15
+      }
+    }
+  }
+}
