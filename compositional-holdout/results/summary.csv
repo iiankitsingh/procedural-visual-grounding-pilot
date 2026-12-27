@@ -1,0 +1,9 @@
+method,condition,n,familiar_hits,heldout_hits,heldout_minus_familiar_pp,paired_low_pp,paired_high_pp,heldout_only,familiar_only,heldout_abstentions,familiar_abstentions
+marginal,clean,216,216,216,0.0,0.0,0.0,0,0,0,0
+marginal,shifted,216,131,131,0.0,0.0,0.0,0,0,0,0
+additive,clean,216,216,216,0.0,0.0,0.0,0,0,0,0
+additive,shifted,216,130,131,0.462963,0.0,1.388889,1,0,0,0
+observed_joint,clean,216,216,0,-100.0,-100.0,-100.0,0,216,216,0
+observed_joint,shifted,216,131,0,-60.648148,-64.814815,-56.481481,0,131,216,0
+classical,clean,216,216,216,0.0,0.0,0.0,0,0,0,0
+classical,shifted,216,120,120,0.0,0.0,0.0,0,0,0,0

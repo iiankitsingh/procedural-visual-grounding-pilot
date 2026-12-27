@@ -112,3 +112,7 @@ Eight unit tests cover scene determinism, split separation, prompt uniqueness an
 ### Equal-budget augmentation diversity
 
 [Directional augmentation transfer](silhouette-orientation-transfer/README.md) compares three equal-training-budget classifiers on 720 fresh training and 360 held-out bases. On four oblique directions not used in training, mixed-direction augmentation improves accuracy from 839/1,440 to 1,330/1,440 (+34.10 pp), while vertical-only accuracy drops 2.78 pp under diverse training. No exact normalized feature overlap on the primary oblique subset. Exact-mask classification diagnostic, four focused and 32 original tests, identical Mac replay.
+
+### Strict image-level composition holdout
+
+[Learned compositional candidate scoring](compositional-holdout/README.md), informed by John6666's technical feedback, excludes all six heldout pairs from every training image per fold. 864 train and 864 matched test images; marginal and additive methods hit 216/216 clean withheld targets and 131/216 shifted withheld targets, with no meaningful familiar-withheld gap in this controlled setting. Five focused and 32 original tests; independently audited 3,456 predictions, exact replay. Synthetic only, not a natural-image or novelty claim.
