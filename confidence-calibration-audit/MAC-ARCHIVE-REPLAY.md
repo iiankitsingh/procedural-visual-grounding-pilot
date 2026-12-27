@@ -1,0 +1,5 @@
+# Apple Silicon archive-angle replay validation
+
+On December 27, 2026, Python 3.12.15, NumPy 2.3.5, SciPy 1.17.0 and Pillow 13.0.0 on macOS arm64: strict independent generator replay rejected a differing floating-point angle field. Full diagnostic found 2,226 angle fields different across 844 of 1,728 scenes (maximum absolute difference 1.1102230246251565e-16); every RGB/mask/layout digest, prompt, visible area and non-angle field matched exactly.
+
+The optional archive-angle reconstruction was then run unchanged. All 13 tests passed; study and independent audit each reconstructed 108 layouts and 864 rotation scenes using 588 exact archived slots (306 slots differed from fresh draws). All 1,728 complete annotations, prompts and image/mask identities matched exactly, all 1,152 original point outcomes, 30 lookup rows, 90 exact summaries, 900 reliability bins and 3,000 independent bootstrap draws passed, and all six aggregate files matched the original Linux strict results byte-for-byte. This is archive-driven reconstruction, not independent fresh-generator replication on Mac. No original data, prediction, outcome, protocol or metric was modified.

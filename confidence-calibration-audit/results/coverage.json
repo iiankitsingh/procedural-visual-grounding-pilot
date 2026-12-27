@@ -1,0 +1,11 @@
+{
+  "dev_layouts": 36,
+  "dev_queries": 576,
+  "lookup_sha256": "5d54e1f28b9b4599d73522588b4ff0a6652b2c4a53fcc16e93b3ec3f283b24b0",
+  "predictions_per_estimator": 1152,
+  "probability_prediction_coverage": 1.0,
+  "source_mask_hashes_verified": 1728,
+  "source_scene_hashes_verified": 1728,
+  "test_layouts": 72,
+  "test_queries": 1152
+}

@@ -96,3 +96,7 @@ Each `dataset/dev` and `dataset/test` directory contains RGB `images/`, binary `
 ## Validation and attribution
 
 Eight unit tests cover scene determinism, split separation, prompt uniqueness and hard negatives, visible-mask and reference-point validity, metric behavior, actual shape-and-color prediction on a controlled test, center/fallback behavior and Wilson bounds. The source was frozen before held-out evaluation. The independent audit verified 558 images and 1,674 prediction records. The pilot was prepared with automated development assistance and has not undergone independent peer review.
+
+## Follow-up: synthetic confidence calibration
+
+[Retrospective probability calibration audit](confidence-calibration-audit/README.md) retains the original 576 development and 1,152 test queries and verifies all archived image/mask digests. A fixed mixed-dev margin-bin probability estimate reduces Brier from .1776 (constant) to .0513, but joint-condition calibration error is substantially higher; constructed prevalence weighting also exposes calibration sensitivity. Eight tests, exact independent aggregation of 90 summaries/900 bins, 3,000 paired cluster draws and byte-identical cloud replay passed. Descriptive synthetic diagnostics only, not natural-image performance or a new independent validation.
